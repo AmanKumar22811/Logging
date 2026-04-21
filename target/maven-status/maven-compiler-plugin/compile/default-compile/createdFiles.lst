@@ -1,0 +1,6 @@
+com\example\springDataJpaAssignment\service\TraineeService.class
+com\example\springDataJpaAssignment\repositories\ITraineJpaRepository.class
+com\example\springDataJpaAssignment\Application.class
+com\example\springDataJpaAssignment\entities\Trainee.class
+com\example\springDataJpaAssignment\exception\GlobalExceptionHandler.class
+com\example\springDataJpaAssignment\controller\Controller.class
